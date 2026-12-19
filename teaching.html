@@ -10,9 +10,9 @@
   <meta property="og:description" content="Teaching experience of Diego Ramírez, PhD student in Public Policy at Northeastern University.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://sebastianramirezram.github.io/teaching.html">
-  <meta property="og:image" content="https://sebastianramirezram.github.io/headshot.jpg">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="style.css?v=8">
+  <meta property="og:image" content="https://sebastianramirezram.github.io/diego-ramirez.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 
@@ -123,30 +123,31 @@
   <div class="card">
     <div class="distinction-item">
       <span>
-        <strong>🏆 Top Saber Pro Score</strong>
-        <span style="color: var(--text-muted); font-size: 0.87rem; display: block; margin-top: 2px;">
-          Distinction for a top score on the national standardized test of higher education (Colombia)
-        </span>
+        <strong>APPAM Spencer Scholarship</strong>
+        <span class="distinction-detail">Association for Public Policy Analysis and Management</span>
+      </span>
+      <span class="distinction-year">2026</span>
+    </div>
+    <div class="distinction-item">
+      <span>
+        <strong>Young Researcher Fellowship</strong>
+        <span class="distinction-detail">Universidad del Rosario</span>
+      </span>
+      <span class="distinction-year">2018</span>
+    </div>
+    <div class="distinction-item">
+      <span>
+        <strong>Top Saber Pro score</strong>
+        <span class="distinction-detail">Colombia’s national higher education examination</span>
       </span>
       <span class="distinction-year">2016</span>
     </div>
     <div class="distinction-item">
       <span>
-        <strong>🎓 Undergraduate Scholarship</strong>
-        <span style="color: var(--text-muted); font-size: 0.87rem; display: block; margin-top: 2px;">
-          Full scholarship for undergraduate studies at Universidad Nacional de Colombia
-        </span>
+        <strong>Undergraduate scholarship</strong>
+        <span class="distinction-detail">Full scholarship at Universidad Nacional de Colombia</span>
       </span>
       <span class="distinction-year">2012</span>
-    </div>
-    <div class="distinction-item">
-      <span>
-        <strong>🔬 Young Researcher Fellowship</strong>
-        <span style="color: var(--text-muted); font-size: 0.87rem; display: block; margin-top: 2px;">
-          Awarded at Universidad del Rosario for early-career research contributions
-        </span>
-      </span>
-      <span class="distinction-year">2018</span>
     </div>
   </div>
 
@@ -223,7 +224,7 @@
 </footer>
 
 <script>
-  fetch('https://gyzdyseccvxugfujalqs.supabase.co/rest/v1/page_views', {
+  if (location.hostname === 'sebastianramirezram.github.io') fetch('https://gyzdyseccvxugfujalqs.supabase.co/rest/v1/page_views', {
     method: 'POST',
     headers: {
       'apikey': 'sb_publishable_craMqAF_LuUVH7ZFzMwBlA_0O2LuQ2U',
